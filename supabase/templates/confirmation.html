@@ -1,0 +1,12 @@
+<h1>FINORA</h1>
+<p>
+  {{ if eq .Data.locale "ru" }} Подтвердите электронную почту, чтобы открыть рабочую область FINORA.
+  {{ else if eq .Data.locale "en" }} Verify your email to open your FINORA workspace. {{ else }}
+  FINORA ish maydonini ochish uchun elektron pochtangizni tasdiqlang. {{ end }}
+</p>
+<p>
+  <a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&amp;type=email">
+    {{ if eq .Data.locale "ru" }}Подтвердить почту{{ else if eq .Data.locale "en" }}Verify email{{
+    else }}Pochtani tasdiqlash{{ end }}
+  </a>
+</p>
